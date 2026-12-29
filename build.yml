@@ -12,3 +12,4 @@ jobs:
       - run: unzip -o pg-app.zip && gradle -p pg-app assembleDebug
       - uses: actions/upload-artifact@v4
         with: { name: my-pg-apk, path: pg-app/app/build/outputs/apk/debug/app-debug.apk }
+
